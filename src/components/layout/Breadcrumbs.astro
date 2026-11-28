@@ -10,22 +10,20 @@ const { items, label } = Astro.props;
 
 <nav aria-label={label}>
   <ol>
-    {
-      items.map((item, index) => (
-        <li>
-          {index > 0 && (
-            <span class="separator" aria-hidden="true">
-              /
-            </span>
-          )}
-          {index === items.length - 1 ? (
-            <span aria-current="page">{item.name}</span>
-          ) : (
-            <a href={item.path}>{item.name}</a>
-          )}
-        </li>
-      ))
-    }
+    {items.map((item, index) => (
+      <li>
+        {index > 0 && (
+          <span class="separator" aria-hidden="true">
+            /
+          </span>
+        )}
+        {index === items.length - 1 ? (
+          <span aria-current="page">{item.name}</span>
+        ) : (
+          <a href={item.path}>{item.name}</a>
+        )}
+      </li>
+    ))}
   </ol>
 </nav>
 

@@ -18,45 +18,54 @@ const t = translate(locale);
       {t('A little room to experiment', 'Ruang untuk bereksperimen')}
     </p>
     <h1>
-      {t('Serious thinking.', 'Berpikir serius.')}<br /><span
-        >{t('Playful learning.', 'Belajar sambil bermain.')}</span
-      >
+      {t('Serious thinking.', 'Berpikir serius.')}
+      <br />
+      <span>{t('Playful learning.', 'Belajar sambil bermain.')}</span>
     </h1>
     <p class="intro muted">
-      {
-        t(
-          'Small experiments about the decisions behind everyday systems. No sign-up. No leaderboard pressure. Just curiosity.',
-          'Eksperimen kecil tentang keputusan di balik sistem sehari-hari. Tanpa pendaftaran dan persaingan peringkat. Cukup rasa ingin tahu.',
-        )
-      }
+      {t(
+        'Small experiments about the decisions behind everyday systems. No sign-up. No leaderboard pressure. Just curiosity.',
+        'Eksperimen kecil tentang keputusan di balik sistem sehari-hari. Tanpa pendaftaran dan persaingan peringkat. Cukup rasa ingin tahu.',
+      )}
     </p>
     <article class="experiment">
       <div>
         <p class="eyebrow">01 / {t('Ready to play', 'Siap dimainkan')}</p>
-        <h2>Access Control<br />Challenge</h2>
+        <h2>
+          Access Control
+          <br />
+          Challenge
+        </h2>
         <p>
-          {
-            t(
-              'Who can read, edit, or approve a record? Design a policy that keeps work moving without opening the wrong doors.',
-              'Siapa yang boleh membaca, mengubah, atau menyetujui data? Rancang aturan agar pekerjaan berjalan tanpa memberikan akses yang tidak semestinya.',
-            )
-          }
+          {t(
+            'Who can read, edit, or approve a record? Design a policy that keeps work moving without opening the wrong doors.',
+            'Siapa yang boleh membaca, mengubah, atau menyetujui data? Rancang aturan agar pekerjaan berjalan tanpa memberikan akses yang tidak semestinya.',
+          )}
         </p>
         <div class="tags">
           <span class="pill">{t('Logic puzzle', 'Teka-teki logika')}</span>
           <span class="pill">{t('27 checks', '27 pemeriksaan')}</span>
           <span class="pill">{t('Browser only', 'Langsung di browser')}</span>
         </div>
-        <a class="button" href={localizedPath('/playground/access-control/', locale)}
-          >{t('Enter the challenge', 'Mulai tantangan')} ↗</a
-        >
+        <a class="button" href={localizedPath('/playground/access-control/', locale)}>
+          {t('Enter the challenge', 'Mulai tantangan')} ↗
+        </a>
       </div>
       <div class="terminal" aria-hidden="true">
         <p>&gt; {t('load policy', 'muat aturan')}</p>
-        <p>{t('AGENT', 'AGEN')} <span>●</span></p>
-        <p>{t('MANAGER', 'MANAJER')} <span>●</span></p>
-        <p>AUDITOR <span>●</span></p>
-        <p>&gt; {t('awaiting your rules', 'menunggu aturanmu')}<span class="cursor">_</span></p>
+        <p>
+          {t('AGENT', 'AGEN')} <span>●</span>
+        </p>
+        <p>
+          {t('MANAGER', 'MANAJER')} <span>●</span>
+        </p>
+        <p>
+          AUDITOR <span>●</span>
+        </p>
+        <p>
+          &gt; {t('awaiting your rules', 'menunggu aturanmu')}
+          <span class="cursor">_</span>
+        </p>
       </div>
     </article>
     <div class="coming">
@@ -64,34 +73,28 @@ const t = translate(locale);
         <p class="eyebrow">{t('On the drawing board', 'Dalam rencana')}</p>
         <h3>API Performance Lab</h3>
         <p class="muted">
-          {
-            t(
-              'An upcoming experiment in latency, caching, and trade-offs.',
-              'Rencana eksperimen tentang latensi, caching, dan konsekuensi setiap pilihan.',
-            )
-          }
+          {t(
+            'An upcoming experiment in latency, caching, and trade-offs.',
+            'Rencana eksperimen tentang latensi, caching, dan konsekuensi setiap pilihan.',
+          )}
         </p>
       </div>
       <div>
         <p class="eyebrow">{t('On the drawing board', 'Dalam rencana')}</p>
         <h3>System Builder</h3>
         <p class="muted">
-          {
-            t(
-              'An upcoming experiment in connecting the right components.',
-              'Rencana eksperimen tentang menghubungkan komponen sistem yang tepat.',
-            )
-          }
+          {t(
+            'An upcoming experiment in connecting the right components.',
+            'Rencana eksperimen tentang menghubungkan komponen sistem yang tepat.',
+          )}
         </p>
       </div>
     </div>
     <p class="note muted">
-      {
-        t(
-          'Educational simulations—not production benchmarks or security audits.',
-          'Simulasi edukatif—bukan tolok ukur produksi atau audit keamanan.',
-        )
-      }
+      {t(
+        'Educational simulations—not production benchmarks or security audits.',
+        'Simulasi edukatif—bukan tolok ukur produksi atau audit keamanan.',
+      )}
     </p>
   </main>
 </BaseLayout>

@@ -1,6 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/cv/andicha-eka-prastya-cv.pdf",
+      "destination": "/cv/Andicha%20Eka%20Prastya%20-%20CV.pdf",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

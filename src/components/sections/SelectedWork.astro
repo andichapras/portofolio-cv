@@ -12,19 +12,21 @@ const projects = await getPublishedProjects();
 <section id="work" class="section" aria-labelledby="work-title">
   <div class="section-heading">
     <div>
-      <p class="eyebrow"><span class="index">02 /</span>{t('Selected work', 'Proyek pilihan')}</p>
+      <p class="eyebrow">
+        <span class="index">02 /</span>
+        {t('Selected work', 'Proyek pilihan')}
+      </p>
       <h2 id="work-title">
-        {t('Real work.', 'Pengalaman nyata.')}<br />
+        {t('Real work.', 'Pengalaman nyata.')}
+        <br />
         {t('Thoughtful solutions.', 'Solusi yang dipikirkan matang.')}
       </h2>
     </div>
     <p class="muted">
-      {
-        t(
-          'Six projects. Different challenges. One connected perspective.',
-          'Enam proyek. Beragam tantangan. Satu perspektif yang menyeluruh.',
-        )
-      }
+      {t(
+        `${projects.length} projects in banking and financing.`,
+        `${projects.length} proyek di bidang perbankan dan pembiayaan.`,
+      )}
     </p>
   </div>
   <div class="project-carousel" data-project-carousel>
@@ -52,23 +54,25 @@ const projects = await getPublishedProjects();
         type="button"
         data-previous
         aria-label={t('Previous project', 'Proyek sebelumnya')}
-        aria-controls="project-stage">←</button
+        aria-controls="project-stage"
       >
+        ←
+      </button>
       <p class="carousel-status" data-carousel-status aria-live="polite" aria-atomic="true"></p>
       <button
         type="button"
         data-next
         aria-label={t('Next project', 'Proyek berikutnya')}
-        aria-controls="project-stage">→</button
+        aria-controls="project-stage"
       >
+        →
+      </button>
     </div>
     <p class="carousel-hint" id="project-hint" data-carousel-controls hidden>
-      {
-        t(
-          'Swipe or drag to explore. Use the arrow keys when the cards are focused.',
-          'Geser untuk menjelajah. Gunakan tombol panah saat area kartu mendapat fokus.',
-        )
-      }
+      {t(
+        'Swipe or drag to explore. Use the arrow keys when the cards are focused.',
+        'Geser untuk menjelajah. Gunakan tombol panah saat area kartu mendapat fokus.',
+      )}
     </p>
     <div
       class="project-stage"
@@ -76,13 +80,11 @@ const projects = await getPublishedProjects();
       data-project-stage
       aria-label={t('Project cards', 'Kartu proyek')}
     >
-      {
-        projects.map((project, index) => (
-          <div class="project-slide" data-project-slide data-title={project.data.title}>
-            <ProjectCard project={project} index={index} locale={locale} />
-          </div>
-        ))
-      }
+      {projects.map((project, index) => (
+        <div class="project-slide" data-project-slide data-title={project.data.title}>
+          <ProjectCard project={project} index={index} locale={locale} />
+        </div>
+      ))}
     </div>
     <div
       class="carousel-picker"
@@ -91,18 +93,16 @@ const projects = await getPublishedProjects();
       role="group"
       aria-label={t('Choose a project', 'Pilih proyek')}
     >
-      {
-        projects.map((project, index) => (
-          <button
-            type="button"
-            data-project-picker={index}
-            aria-label={project.data.title}
-            aria-controls="project-stage"
-          >
-            <span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
-          </button>
-        ))
-      }
+      {projects.map((project, index) => (
+        <button
+          type="button"
+          data-project-picker={index}
+          aria-label={project.data.title}
+          aria-controls="project-stage"
+        >
+          <span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+        </button>
+      ))}
     </div>
   </div>
 </section>

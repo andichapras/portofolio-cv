@@ -85,7 +85,10 @@ with the infrastructure team on Datadog-related work.
 Full-stack standardization work at NDS using Next.js, Java 17, Spring Boot, relational databases,
 and Redis, with Docker, nginx, and ngrok as supporting tools.
 
-All six projects share one bilingual Content Collection in `src/content/projects/`. Their public
+Centralized Notification System covers requirements analysis, notification integration design,
+API specifications, and technical guidance for mini-app teams at Mandiri Utama Finance.
+
+All projects share one bilingual Content Collection in `src/content/projects/`. Their public
 detail pages distinguish personal contributions, shared ownership, and planned work. Confidential
 application screenshots and unsupported performance metrics are not published.
 
@@ -113,13 +116,13 @@ audits, or representations of confidential employer systems.
 - Markdown and Astro Content Collections for bilingual project content.
 - Vitest for game rules, language helpers, and carousel navigation rules.
 - Custom CSS for the visual system, responsive layout, and themes.
-- Bun 1.4.2 for package management and project scripts.
+- Bun 1.4.5 for package management and project scripts.
 
 ## Run locally
 
 Requirements:
 
-- [Bun 1.4.2](https://bun.com/)
+- [Bun 1.4.5](https://bun.com/)
 
 Install dependencies:
 
@@ -152,7 +155,7 @@ The public PDF is available through **View CV** and **Download CV** in the intro
 The view action opens the PDF in a new tab using the visitor's browser. The stable filename is:
 
 ```text
-public/cv/andicha-eka-prastya-cv.pdf
+public/cv/Andicha Eka Prastya - CV.pdf
 ```
 
 Keeping this filename unchanged allows the PDF to be replaced later without changing the website
@@ -160,13 +163,13 @@ code. Rebuild and redeploy after replacing it to update the published website.
 
 ## Current status
 
-The homepage, professional timeline, six-project carousel, project index and detail pages,
+The homepage, professional timeline, project carousel, project index and detail pages,
 theme switcher, bilingual routes, and first playground challenge are implemented.
 
 The carousel uses CSS perspective rather than WebGL, with previous/next buttons, direct project
 selection, keyboard controls, mouse drag, and touch swipes. It never advances automatically.
 Reduced-motion preferences disable transitions. Without JavaScript or browser support for `inert`
-and CSS perspective, it remains a linked grid. A list-view toggle makes all six projects visible
+and CSS perspective, it remains a linked grid. A list-view toggle makes all projects visible
 without leaving the homepage. Runtime and visual review of these changes remains pending.
 
 Planned improvements include further case-study evidence, additional system-thinking games, and
@@ -244,7 +247,7 @@ The primary address is [www.andichapras.com](https://www.andichapras.com/). The 
 redirects to it. English and Indonesian pages have their own canonical URLs and reciprocal
 language links, so each version can be discovered independently.
 
-The site presents Andicha's experience in readable, static HTML, including the six professional
+The site presents Andicha's experience in readable, static HTML, including the professional
 projects and their responsibilities. Structured data connects the personal profile, professional
 social accounts, project listing, and project navigation. It does not add unverified achievements
 or present a career goal as a current job title.

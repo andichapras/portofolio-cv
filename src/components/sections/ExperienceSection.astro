@@ -11,43 +11,38 @@ const t = translate(locale);
       <p class="eyebrow">
         <span class="index">01 /</span>
         {t('The journey', 'Perjalanan karier')}
-      </p><h2 id="experience-heading">
-        {t('Built on experience.', 'Bertumbuh lewat pengalaman.')}
-      </h2>
+      </p>
+      <h2 id="experience-heading">{t('Built on experience.', 'Bertumbuh lewat pengalaman.')}</h2>
     </div>
     <p class="muted">
-      {
-        t(
-          'Working across teams, requirements, and the systems that connect them.',
-          'Menghubungkan tim, kebutuhan, dan sistem melalui kolaborasi.',
-        )
-      }
+      {t(
+        'Working across teams, requirements, and the systems that connect them.',
+        'Menghubungkan tim, kebutuhan, dan sistem melalui kolaborasi.',
+      )}
     </p>
   </div>
-  {
-    experience.map((job, index) => (
-      <article class="role">
-        <p class="period">
-          <span class="role-dot" aria-hidden="true" />
-          {job.startYear} — {job.endYear ?? t('Present', 'Sekarang')}
-          {job.endYear === null && <span class="current">{t('Current', 'Saat ini')}</span>}
-        </p>
-        <div>
-          <>
-            <p class="eyebrow">
-              0{index + 1} / {job.role}
-            </p>
-            <h3>{job.company}</h3>
-          </>
-        </div>
-        <ul>
-          {job.highlights[locale].map((highlight) => (
-            <li>{highlight}</li>
-          ))}
-        </ul>
-      </article>
-    ))
-  }
+  {experience.map((job, index) => (
+    <article class="role">
+      <p class="period">
+        <span class="role-dot" aria-hidden="true" />
+        {job.startYear} — {job.endYear ?? t('Present', 'Sekarang')}
+        {job.endYear === null && <span class="current">{t('Current', 'Saat ini')}</span>}
+      </p>
+      <div>
+        <>
+          <p class="eyebrow">
+            0{index + 1} / {job.role}
+          </p>
+          <h3>{job.company}</h3>
+        </>
+      </div>
+      <ul>
+        {job.highlights[locale].map((highlight) => (
+          <li>{highlight}</li>
+        ))}
+      </ul>
+    </article>
+  ))}
 </section>
 <style>
   .experience {

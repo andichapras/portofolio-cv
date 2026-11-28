@@ -27,34 +27,32 @@ const breadcrumbs = [
     <Breadcrumbs items={breadcrumbs} label={t('Breadcrumb', 'Jejak navigasi')} />
     <article>
       <header class="project-intro">
-        <p class="eyebrow">{data.organization} / {data.role}</p>
+        <p class="eyebrow">
+          {data.organization} / {data.role}
+        </p>
         <h1>{data.title}</h1>
         <p class="project-lead">{data.summary[locale]}</p>
         <p class="focus">{data.focus[locale]}</p>
       </header>
       <div class="detail-grid">
         <div>
-          {
-            data.sections.map((section) => (
-              <section class="story-section">
-                <h2>{section.heading[locale]}</h2>
-                <p>{section.text[locale]}</p>
-              </section>
-            ))
-          }
+          {data.sections.map((section) => (
+            <section class="story-section">
+              <h2>{section.heading[locale]}</h2>
+              <p>{section.text[locale]}</p>
+            </section>
+          ))}
         </div>
         <aside class="stack" aria-labelledby="stack-title">
           <p class="eyebrow">{t('Engineering toolkit', 'Perangkat pengembangan')}</p>
           <h2 id="stack-title">{t('Technology & scope', 'Teknologi & lingkup')}</h2>
           <dl>
-            {
-              data.stack.map((group) => (
-                <div>
-                  <dt>{group.label[locale]}</dt>
-                  <dd>{group.tools}</dd>
-                </div>
-              ))
-            }
+            {data.stack.map((group) => (
+              <div>
+                <dt>{group.label[locale]}</dt>
+                <dd>{group.tools}</dd>
+              </div>
+            ))}
           </dl>
         </aside>
       </div>
@@ -62,9 +60,9 @@ const breadcrumbs = [
         <h2>
           {t('Let’s talk about your next challenge.', 'Mari diskusikan tantangan berikutnya.')}
         </h2>
-        <a class="button" href={localizedPath('/#contact', locale)}
-          >{t('Start a conversation', 'Mulai percakapan')} ↗</a
-        >
+        <a class="button" href={localizedPath('/#contact', locale)}>
+          {t('Start a conversation', 'Mulai percakapan')} ↗
+        </a>
       </div>
     </article>
   </main>

@@ -14,87 +14,82 @@ const t = translate(locale);
   )}
 >
   <main id="main-content" class="container section" tabindex="-1">
-    <a class="text-link" href={localizedPath('/playground/', locale)}
-      >← {t('All experiments', 'Semua eksperimen')}</a
-    >
+    <a class="text-link" href={localizedPath('/playground/', locale)}>
+      ← {t('All experiments', 'Semua eksperimen')}
+    </a>
     <header class="game-heading">
-      <p class="eyebrow"><span class="index">01 /</span> Access Control Challenge</p><h1>
-        {t('The right access.', 'Akses yang tepat.')}<br />{
-          t('For the right people.', 'Untuk orang yang tepat.')
-        }
-      </h1><p class="muted">
-        {
-          t(
-            'You’re designing permissions for a fictional branch-based system. Let legitimate work happen. Keep everything else out.',
-            'Kamu merancang izin untuk sistem cabang fiktif. Izinkan pekerjaan yang sah dan cegah akses yang tidak semestinya.',
-          )
-        }
+      <p class="eyebrow">
+        <span class="index">01 /</span> Access Control Challenge
+      </p>
+      <h1>
+        {t('The right access.', 'Akses yang tepat.')}
+        <br />
+        {t('For the right people.', 'Untuk orang yang tepat.')}
+      </h1>
+      <p class="muted">
+        {t(
+          'You’re designing permissions for a fictional branch-based system. Let legitimate work happen. Keep everything else out.',
+          'Kamu merancang izin untuk sistem cabang fiktif. Izinkan pekerjaan yang sah dan cegah akses yang tidak semestinya.',
+        )}
       </p>
     </header>
     <section class="brief" aria-labelledby="brief-title">
-      <h2 id="brief-title">{t('Your mission', 'Misimu')}</h2><ul>
+      <h2 id="brief-title">{t('Your mission', 'Misimu')}</h2>
+      <ul>
         <li>
           <strong>{t('Agent:', 'Agen:')}</strong>
-          {
-            t(
-              'read and edit their own records. Never approve.',
-              'membaca dan mengubah data milik sendiri. Tidak boleh menyetujui.',
-            )
-          }
-        </li><li>
-          <strong>{t('Manager:', 'Manajer:')}</strong>
-          {
-            t(
-              'read all records in their branch. Approve other people’s records in that branch, but never their own. Never edit.',
-              'membaca semua data di cabangnya. Menyetujui data orang lain di cabang tersebut, tetapi tidak boleh menyetujui data sendiri. Tidak boleh mengubah data.',
-            )
-          }
-        </li><li>
-          <strong>Auditor:</strong>
-          {
-            t(
-              'read records across all branches. Never edit or approve.',
-              'membaca data di semua cabang. Tidak boleh mengubah atau menyetujui.',
-            )
-          }
+          {t(
+            'read and edit their own records. Never approve.',
+            'membaca dan mengubah data milik sendiri. Tidak boleh menyetujui.',
+          )}
         </li>
-      </ul><p>
-        {
-          t(
-            '“Same branch” includes the user’s own records. Use the self-approval safeguard when scope alone is not enough.',
-            '“Cabang yang sama” mencakup data milik sendiri. Gunakan pengaman persetujuan data sendiri jika cakupan akses saja belum cukup.',
-          )
-        }
-      </p><p class="muted">
-        {
-          t(
-            'Each role is tested for read, edit, and approve against an own record, a colleague’s record in the same branch, and a record in another branch: 27 checks in total.',
-            'Setiap peran diuji untuk membaca, mengubah, dan menyetujui data sendiri, data rekan satu cabang, dan data cabang lain: total 27 pemeriksaan.',
-          )
-        }
+        <li>
+          <strong>{t('Manager:', 'Manajer:')}</strong>
+          {t(
+            'read all records in their branch. Approve other people’s records in that branch, but never their own. Never edit.',
+            'membaca semua data di cabangnya. Menyetujui data orang lain di cabang tersebut, tetapi tidak boleh menyetujui data sendiri. Tidak boleh mengubah data.',
+          )}
+        </li>
+        <li>
+          <strong>Auditor:</strong>
+          {t(
+            'read records across all branches. Never edit or approve.',
+            'membaca data di semua cabang. Tidak boleh mengubah atau menyetujui.',
+          )}
+        </li>
+      </ul>
+      <p>
+        {t(
+          '“Same branch” includes the user’s own records. Use the self-approval safeguard when scope alone is not enough.',
+          '“Cabang yang sama” mencakup data milik sendiri. Gunakan pengaman persetujuan data sendiri jika cakupan akses saja belum cukup.',
+        )}
+      </p>
+      <p class="muted">
+        {t(
+          'Each role is tested for read, edit, and approve against an own record, a colleague’s record in the same branch, and a record in another branch: 27 checks in total.',
+          'Setiap peran diuji untuk membaca, mengubah, dan menyetujui data sendiri, data rekan satu cabang, dan data cabang lain: total 27 pemeriksaan.',
+        )}
       </p>
     </section>
-    <noscript
-      ><p class="no-script">
-        {
-          t(
-            'This game needs JavaScript to evaluate your policy. The mission above and the rest of the portfolio remain available without it.',
-            'Game ini membutuhkan JavaScript untuk mengevaluasi aturanmu. Penjelasan misi dan konten portofolio tetap dapat dibaca tanpa JavaScript.',
-          )
-        }
-      </p></noscript
-    >
+    <noscript>
+      <p class="no-script">
+        {t(
+          'This game needs JavaScript to evaluate your policy. The mission above and the rest of the portfolio remain available without it.',
+          'Game ini membutuhkan JavaScript untuk mengevaluasi aturanmu. Penjelasan misi dan konten portofolio tetap dapat dibaca tanpa JavaScript.',
+        )}
+      </p>
+    </noscript>
     <div id="access-game-host">
       <div id="game-recovery" class="no-script" role="status" hidden>
         <p>
-          {
-            t(
-              'The game is taking longer to load. You can reload the page or continue exploring my experience.',
-              'Game membutuhkan waktu lebih lama untuk dimuat. Kamu bisa memuat ulang halaman atau melanjutkan membaca pengalaman saya.',
-            )
-          }
+          {t(
+            'The game is taking longer to load. You can reload the page or continue exploring my experience.',
+            'Game membutuhkan waktu lebih lama untuk dimuat. Kamu bisa memuat ulang halaman atau melanjutkan membaca pengalaman saya.',
+          )}
         </p>
-        <a class="text-link" href={Astro.url.pathname}>{t('Reload game', 'Muat ulang game')}</a>
+        <a class="text-link" href={Astro.url.pathname}>
+          {t('Reload game', 'Muat ulang game')}
+        </a>
         <a class="text-link" href={`${localizedPath('/', locale)}#experience`}>
           {t('Back to my experience', 'Kembali ke pengalaman saya')}
         </a>
@@ -139,12 +134,10 @@ const t = translate(locale);
       })();
     </script>
     <p class="disclaimer muted">
-      {
-        t(
-          'Educational simulation. This is not a security audit or a production authorization system. Your choices stay in this page’s memory and reset when you reload or switch language.',
-          'Simulasi edukatif, bukan audit keamanan atau sistem otorisasi produksi. Pilihanmu hanya tersimpan di memori halaman dan direset saat memuat ulang atau mengganti bahasa.',
-        )
-      }
+      {t(
+        'Educational simulation. This is not a security audit or a production authorization system. Your choices stay in this page’s memory and reset when you reload or switch language.',
+        'Simulasi edukatif, bukan audit keamanan atau sistem otorisasi produksi. Pilihanmu hanya tersimpan di memori halaman dan direset saat memuat ulang atau mengganti bahasa.',
+      )}
     </p>
   </main>
 </BaseLayout>

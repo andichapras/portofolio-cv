@@ -32,7 +32,7 @@ const {
   title = t(siteConfig.title, 'Andicha Eka Prastya | Software Engineer — Analisis & Desain Sistem'),
   description = t(
     siteConfig.description,
-    'Portofolio Andicha Eka Prastya, Software Engineer dengan fokus analisis kebutuhan dan desain sistem di Jakarta, Indonesia.',
+    'Andicha Eka Prastya (andichapras) adalah Software Engineer di Jakarta dengan pengalaman di sistem perbankan, analisis kebutuhan, desain API, dan kepemimpinan teknis.',
   ),
   noindex = false,
   pageType = 'WebPage',
@@ -79,12 +79,10 @@ const structuredData = createStructuredData({
     <meta name="author" content={siteConfig.name} />
     <meta name="robots" content={noindex ? 'noindex' : 'index, follow, max-image-preview:large'} />
     {!noindex && <link rel="canonical" href={canonical} />}
-    {
-      !noindex &&
-        Object.entries(alternates).map(([hreflang, href]) => (
-          <link rel="alternate" hreflang={hreflang} href={href} />
-        ))
-    }
+    {!noindex &&
+      Object.entries(alternates).map(([hreflang, href]) => (
+        <link rel="alternate" hreflang={hreflang} href={href} />
+      ))}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta property="og:locale" content={language === 'id' ? 'id_ID' : 'en_US'} />
     <meta property="og:locale:alternate" content={language === 'id' ? 'en_US' : 'id_ID'} />
@@ -103,15 +101,13 @@ const structuredData = createStructuredData({
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={socialImage} />
     <meta name="twitter:image:alt" content={socialImageAlt} />
-    {
-      !noindex && (
-        <script
-          is:inline
-          type="application/ld+json"
-          set:html={serializeStructuredData(structuredData)}
-        />
-      )
-    }
+    {!noindex && (
+      <script
+        is:inline
+        type="application/ld+json"
+        set:html={serializeStructuredData(structuredData)}
+      />
+    )}
     <meta name="theme-color" content="#0c0e12" data-theme-color />
     <script is:inline>
       (() => {
@@ -142,12 +138,17 @@ const structuredData = createStructuredData({
     <Analytics />
   </head>
   <body>
-    <a class="skip-link" href="#main-content">{t('Skip to content', 'Lewati ke konten')}</a>
+    <a class="skip-link" href="#main-content">
+      {t('Skip to content', 'Lewati ke konten')}
+    </a>
     <SiteHeader />
     <!-- Each page supplies its own main content inside the shared document shell. -->
     <slot />
     <footer class="container site-footer">
-      <p>© {new Date().getFullYear()} {siteConfig.name}</p><p>
+      <p>
+        © {new Date().getFullYear()} {siteConfig.name}
+      </p>
+      <p>
         {t('Built with curiosity.', 'Dibangun dengan rasa ingin tahu.')}
         <a href={siteConfig.socials.github}>GitHub ↗</a>
       </p>

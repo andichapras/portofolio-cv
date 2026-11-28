@@ -1,12 +1,12 @@
 {
   "name": "portofolio-cv",
-  "description": "Personal portfolio of Andicha Eka Prastya, Software Engineer and System Analyst.",
+  "description": "Personal portfolio of Andicha Eka Prastya, a Software Engineer focused on systems analysis and design.",
   "private": true,
   "type": "module",
   "version": "0.1.0",
-  "packageManager": "bun@1.4.2",
+  "packageManager": "bun@1.4.5",
   "engines": {
-    "bun": "1.4.2"
+    "bun": "1.4.5"
   },
   "scripts": {
     "dev": "astro dev",
@@ -19,24 +19,24 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/react": "^6.0.5",
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/react": "^7.1.9",
+    "@astrojs/sitemap": "^3.7.6",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "astro": "^7.3.1",
-    "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "@vercel/speed-insights": "^2.1.1",
+    "astro": "^7.4.13",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
+    "@astrojs/check": "^0.9.12",
     "@types/node": "^22.0.0",
-    "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0",
-    "prettier": "3.9.6",
-    "prettier-plugin-astro": "0.14.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "3.10.1",
+    "prettier-plugin-astro": "1.1.2",
     "sharp": "^0.35.5",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.10"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "http-cache-semantics": "4.3.0",

@@ -45,28 +45,26 @@ const items = [
   ]}
   aria-label={t('Main navigation', 'Navigasi utama')}
 >
-  {
-    items.map((item) => (
-      <a
-        href={item.href}
-        data-nav-section={item.key}
-        aria-current={item.key === 'work' && onProjects ? 'location' : undefined}
+  {items.map((item) => (
+    <a
+      href={item.href}
+      data-nav-section={item.key}
+      aria-current={item.key === 'work' && onProjects ? 'location' : undefined}
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
       >
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.6"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d={item.icon} />
-        </svg>
-        <span>{item.label}</span>
-      </a>
-    ))
-  }
+        <path d={item.icon} />
+      </svg>
+      <span>{item.label}</span>
+    </a>
+  ))}
 </nav>
 
 <script>

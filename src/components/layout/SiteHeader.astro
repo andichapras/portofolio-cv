@@ -9,9 +9,12 @@ const home = localizedPath('/', locale);
 ---
 
 <header class="site-header container glass-surface">
-  <a class="brand" href={home} aria-label={t('andichapras — Home', 'andichapras — Beranda')}
-    ><span class="brand-mark" aria-hidden="true">a<span>.</span></span><span>andichapras</span></a
-  >
+  <a class="brand" href={home} aria-label={t('andichapras — Home', 'andichapras — Beranda')}>
+    <span class="brand-mark" aria-hidden="true">
+      a<span>.</span>
+    </span>
+    <span>andichapras</span>
+  </a>
   <SiteNavigation placement="desktop" />
   <div class="header-actions">
     <LanguageSwitcher />
@@ -26,9 +29,7 @@ const home = localizedPath('/', locale);
       <span class="theme-toggle-track" aria-hidden="true">
         <svg class="theme-toggle-icon theme-toggle-track-sun" viewBox="0 0 24 24">
           <circle cx="12" cy="12" r="3.5"></circle>
-          <path
-            d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"
-          ></path>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>
         </svg>
         <svg class="theme-toggle-icon theme-toggle-track-moon" viewBox="0 0 24 24">
           <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
@@ -36,9 +37,7 @@ const home = localizedPath('/', locale);
         <span class="theme-toggle-thumb">
           <svg class="theme-toggle-icon theme-toggle-thumb-sun" viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="3.5"></circle>
-            <path
-              d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"
-            ></path>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>
           </svg>
           <svg class="theme-toggle-icon theme-toggle-thumb-moon" viewBox="0 0 24 24">
             <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>

@@ -3,7 +3,7 @@ export const siteConfig = {
   role: 'Software Engineer',
   title: 'Andicha Eka Prastya | Software Engineer — System Analysis & Design',
   description:
-    'Portfolio of Andicha Eka Prastya, a Software Engineer focused on requirements analysis and system design, based in Jakarta, Indonesia.',
+    'Andicha Eka Prastya (andichapras) is a Software Engineer in Jakarta with experience in banking systems, requirements analysis, API design, and technical leadership.',
   language: 'en',
   locale: 'en_US',
   location: 'Jakarta, Indonesia',

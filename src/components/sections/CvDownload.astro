@@ -11,42 +11,38 @@ interface Props {
 const { noteId = 'cv-view-note' } = Astro.props;
 
 // Keep this filename stable so replacing the PDF does not require a code change.
-const filename = 'andicha-eka-prastya-cv.pdf';
-const downloadUrl = `/cv/${filename}`;
+const filename = 'Andicha Eka Prastya - CV.pdf';
+const downloadUrl = `/cv/${encodeURIComponent(filename)}`;
 
 // Checked during rendering/build, not in the visitor's browser.
 const available = existsSync(resolve('public', 'cv', filename));
 ---
 
 <div class="cv-download">
-  {
-    available ? (
-      <>
-        <a
-          class="button secondary"
-          href={downloadUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-describedby={noteId}
-        >
-          {t('View CV', 'Lihat CV')} <span aria-hidden="true">↗</span>
-        </a>
-        <a class="button secondary" href={downloadUrl} download={filename}>
-          {t('Download CV', 'Unduh CV')} <span aria-hidden="true">↓</span>
-        </a>
-      </>
-    ) : (
-      <button class="button secondary" type="button" disabled>
+  {available ? (
+    <>
+      <a
+        class="button secondary"
+        href={downloadUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-describedby={noteId}
+      >
+        {t('View CV', 'Lihat CV')} <span aria-hidden="true">↗</span>
+      </a>
+      <a class="button secondary" href={downloadUrl} download={filename}>
         {t('Download CV', 'Unduh CV')} <span aria-hidden="true">↓</span>
-      </button>
-    )
-  }
+      </a>
+    </>
+  ) : (
+    <button class="button secondary" type="button" disabled>
+      {t('Download CV', 'Unduh CV')} <span aria-hidden="true">↓</span>
+    </button>
+  )}
   <p class="muted" id={noteId}>
-    {
-      available
-        ? t('PDF · View opens in a new tab.', 'PDF · Pratinjau dibuka di tab baru.')
-        : t('PDF coming soon.', 'PDF belum tersedia.')
-    }
+    {available
+      ? t('PDF · View opens in a new tab.', 'PDF · Pratinjau dibuka di tab baru.')
+      : t('PDF coming soon.', 'PDF belum tersedia.')}
   </p>
 </div>
 
