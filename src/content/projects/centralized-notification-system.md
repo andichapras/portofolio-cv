@@ -10,7 +10,7 @@ focus:
 summary:
   en: I worked with teams at MUF to understand their notification needs and independently designed a common way for mini apps to integrate with the super app.
   id: Saya menggali kebutuhan notifikasi bersama beberapa tim di MUF, lalu secara mandiri merancang standar integrasi antara mini app dan super app.
-technologies: [API]
+technologies: [API, UML]
 sections:
   - heading:
       en: One integration standard for mini apps
